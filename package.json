@@ -80,11 +80,12 @@
   },
   "overrides": {
     "@tanstack/react-router": "1.170.46",
-    "@tanstack/router-core": "1.171.39"
+    "@tanstack/router-core": "1.171.39",
+    "tinypool": "^2.1.2"
   },
   "devDependencies": {
     "@eslint/js": "^9.32.0",
-    "@playwright/test": "^1.55.0",
+    "@playwright/test": "^1.66.0",
     "@types/node": "^22.16.5",
     "@types/pdfmake": "^0.3.3",
     "@types/react": "^19.2.0",
@@ -100,7 +101,7 @@
     "prettier": "^3.7.3",
     "typescript": "^5.8.3",
     "typescript-eslint": "^8.56.1",
-    "vite": "^7.3.1",
-    "vitest": "^3.2.4"
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
   }
 }
