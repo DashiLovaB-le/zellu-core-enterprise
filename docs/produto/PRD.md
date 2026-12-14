@@ -29,7 +29,7 @@ Empresas contratam serviços de saúde mental, mas o engajamento dos colaborador
 
 ## 3. Solução
 
-Um companion **multi-tenant** (isolamento por empresa), com **marca única por deploy** (Zēllu via `branding.ts`). White-label **por cliente** (logo/cores/nome distintos) ainda não está no produto — ver `todo/TODO-PRIORIDADES-PRODUCAO.md`.
+Um companion **multi-tenant** (isolamento por empresa), com **marca única por deploy** (Zēllu via `branding.ts`). White-label **por cliente** (logo/cores/nome distintos) ainda não está no produto — ver `docs/historico/2026-08-PRIORIDADES-PRODUCAO.md`.
 
 1. **Mantém o colaborador** em contato leve e frequente com o cuidado emocional
 2. **Gera sinais agregados** para RH (adoção, tendências, alertas)

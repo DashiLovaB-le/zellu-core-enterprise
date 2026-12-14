@@ -71,7 +71,7 @@ Este documento traduz os requisitos do PRD em comportamentos exatos que o códig
 1. Validação dos campos
 2. `signInWithPassword()` no cliente (`auth-context.tsx`)
 3. Role lida de `profiles` via `getUserRole` (JWT validado com `supabase.auth.getUser`)
-4. **Débito:** `accessToken` ainda vai no body das server functions; cookie httpOnly é o próximo passo (`docs/SESSAO-DEBITO.md`)
+4. **Débito:** `accessToken` ainda vai no body das server functions; cookie httpOnly é o próximo passo (`docs/tecnico/SESSAO-HTTPONLY.md`)
 5. Redirect:
    - `admin` → `/admin`
    - `manager` → `/manager/rh-dashboard`

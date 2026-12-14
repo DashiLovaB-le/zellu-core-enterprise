@@ -146,7 +146,7 @@ zellu/
 │   └── components/pages/    # Páginas (mobile/desktop)
 ├── supabase/
 │   └── migrations/          # Migrations do banco de dados
-├── documentacao/            # Documentação completa do projeto
+├── `docs/`            # Documentação completa do projeto
 └── vite.config.ts           # Configuração do Vite
 ```
 
@@ -211,7 +211,7 @@ bun test --coverage
 
 ## 📦 Deploy
 
-A plataforma alvo é a **Vercel** (TanStack Start + Nitro). Detalhes em [`documentacao/DEPLOY-PLAYBOOK.md`](./documentacao/DEPLOY-PLAYBOOK.md).
+A plataforma alvo é a **Vercel** (TanStack Start + Nitro). Detalhes em [`docs/`DEPLOY-PLAYBOOK.md`](./docs/tecnico/DEPLOY-PLAYBOOK.md).
 
 1. Importe o repositório em [vercel.com/new](https://vercel.com/new).
 2. Confirme o Framework Preset **TanStack Start**.
@@ -223,19 +223,19 @@ A plataforma alvo é a **Vercel** (TanStack Start + Nitro). Detalhes em [`docume
 
 ## 📚 Documentação
 
-Toda a documentação detalhada está na pasta [`documentacao/`](./documentacao/):
+Toda a documentação detalhada está na pasta [`docs/`](./docs/) — comece pelo [Roadmap](./docs/ROADMAP.md), a fonte única de status:
 
 | Documento | Descrição |
 |---|---|
-| [PRD](./documentacao/PRD.md) | Product Requirement Document |
-| [User Stories](./documentacao/USER-STORIES.md) | Histórias de usuário |
-| [Roadmap](./documentacao/ROADMAP.md) | Cronograma de fases |
-| [BRD](./documentacao/BRD.md) | Business Requirement Document |
-| [FRD](./documentacao/FRD.md) | Functional Requirement Document |
-| [SDD](./documentacao/SDD.md) | Arquitetura e Design do Sistema |
-| [API Docs](./documentacao/API-DOCS.md) | Documentação de Server Functions |
-| [Test Plan](./documentacao/TEST-PLAN.md) | Plano de testes |
-| [Deploy Playbook](./documentacao/DEPLOY-PLAYBOOK.md) | Playbook de deploy e operação |
+| [PRD](./docs/produto/PRD.md) | Product Requirement Document |
+| [User Stories](./docs/produto/USER-STORIES.md) | Histórias de usuário |
+| [Roadmap](./docs/ROADMAP.md) | Status vivo: o que falta e o que foi entregue |
+| [BRD](./docs/produto/BRD.md) | Business Requirement Document |
+| [FRD](./docs/produto/FRD.md) | Functional Requirement Document |
+| [SDD](./docs/tecnico/SDD.md) | Arquitetura e Design do Sistema |
+| [API Docs](./docs/tecnico/API-DOCS.md) | Documentação de Server Functions |
+| [Test Plan](./docs/tecnico/TEST-PLAN.md) | Plano de testes |
+| [Deploy Playbook](./docs/tecnico/DEPLOY-PLAYBOOK.md) | Playbook de deploy e operação |
 
 ---
 

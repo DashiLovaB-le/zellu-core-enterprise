@@ -1,7 +1,9 @@
+> 🗄️ **Arquivado em 2026-12-14.** Documento congelado, mantido como registro. O status atual está em [`docs/ROADMAP.md`](../ROADMAP.md).
+
 # TODO — Prioridades para produção
 
 > Plano para tornar o Zēllu seguro e vendável a empresas reais.
-> Complementa `TODO-Zellu.md` (Fases 0–16). **Bloqueia** `todo/ROADMAP-MOTOR-INTELIGENCIA-EMOCIONAL.md` até o Bloco 2 estar fechado.
+> Complementa `docs/historico/2026-08-FASES-0-16.md` (Fases 0–16). **Bloqueia** `docs/planos/MOTOR-INTELIGENCIA-EMOCIONAL.md` até o Bloco 2 estar fechado.
 >
 > Status: **Implementado**
 > Origem: análise de código (auth, manager, RLS, chat, RH)
@@ -152,7 +154,7 @@ Sem hábito o RH não vê valor — mesmo com isolamento correto.
 
 ## Fora de escopo (até Blocos 1–2 fechados)
 
-Não iniciar `todo/ROADMAP-MOTOR-INTELIGENCIA-EMOCIONAL.md` (Fases 17+ de ML). Predição em cima de times fictícios e dados misturados entre empresas amplia risco e não gera diferencial comercial.
+Não iniciar `docs/planos/MOTOR-INTELIGENCIA-EMOCIONAL.md` (Fases 17+ de ML). Predição em cima de times fictícios e dados misturados entre empresas amplia risco e não gera diferencial comercial.
 
 Também adiar: SSO corporativo (depois dos convites), app nativo, white-label multi-marca além do branding atual.
 

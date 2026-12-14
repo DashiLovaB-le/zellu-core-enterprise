@@ -4,7 +4,7 @@
 >
 > Base atual (já entregue nas Fases 4–14): chat LLM, check-ins, hábitos, timeline, dashboard emocional, insights por LLM, preventiva por regras heurísticas, plano de cuidado, dashboard RH agregado.
 >
-> Status: **Planejado — bloqueado** até os Blocos 1–2 de `todo/TODO-PRIORIDADES-PRODUCAO.md` (isolamento por empresa + auth).
+> Status: **Planejado — desbloqueado** (as prioridades de produção foram entregues). Status atual em [`docs/ROADMAP.md`](../ROADMAP.md).
 > Última atualização: 2026-08-17
 
 ---
@@ -209,7 +209,7 @@ Dados brutos → Feature Store → Modelos ML → Sinais preditivos
 > Objetivo: empacotar o motor como diferencial comercial da Zēllu.
 
 - [ ] **24.1** Copy de produto: “Motor de Inteligência Emocional” (landing interna / proposta comercial)
-- [ ] **24.2** Atualizar `docs/POSICIONAMENTO.md` e `docs/PROPOSTA-COMERCIAL.md` com capacidade preditiva
+- [ ] **24.2** Atualizar `docs/produto/POSICIONAMENTO.md` e `docs/comercial/PROPOSTA-COMERCIAL.md` com capacidade preditiva
 - [ ] **24.3** Checklist LGPD: base legal, minimização, retenção, direitos do titular, DPIA se necessário
 - [ ] **24.4** UX de transparência no companion (“Como chegamos nisso?” — fatores, sem jargão)
 - [ ] **24.5** Educação do RH: guia de uso responsável das previsões
@@ -323,12 +323,12 @@ Use esta lista para puxar issues/PRs:
 
 ## Relação com o TODO existente
 
-Este arquivo **continua** o ciclo após `TODO-Zellu.md` (Fases 0–16).
+Este arquivo **continua** o ciclo após `docs/historico/2026-08-FASES-0-16.md` (Fases 0–16).
 
 | Arquivo | Escopo |
 |---|---|
-| `TODO-Zellu.md` | Produto companion + manager + admin (entregue em grande parte) |
-| `todo/ROADMAP-MOTOR-INTELIGENCIA-EMOCIONAL.md` | Evolução ML + GenAI → Motor de Inteligência Emocional |
+| `docs/historico/2026-08-FASES-0-16.md` | Produto companion + manager + admin (entregue em grande parte) |
+| `docs/planos/MOTOR-INTELIGENCIA-EMOCIONAL.md` | Evolução ML + GenAI → Motor de Inteligência Emocional |
 
 Quando uma fase deste roadmap iniciar, marcar o status no topo deste arquivo e abrir subtarefas no board/PR.
 

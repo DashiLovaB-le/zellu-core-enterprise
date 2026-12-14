@@ -1,7 +1,9 @@
+> 🗄️ **Arquivado em 2026-12-14.** Documento congelado, mantido como registro. O status atual está em [`docs/ROADMAP.md`](../ROADMAP.md).
+
 # Análise Completa — Zēllu
 
 > **Última atualização:** 2026-08-28  
-> **Fonte:** código em `src/`, migrations `007`–`017` no repositório, `documentacao/` v1.2, `PRODUCT.md` (Impeccable), deck em `apresentacao/`, landing pública `/`, UI clay, companions, tour de produto, Resend (convites + leads da landing).
+> **Fonte:** código em `src/`, migrations `007`–`017` no repositório, `docs/` v1.2, `PRODUCT.md` (Impeccable), deck em `apresentacao/`, landing pública `/`, UI clay, companions, tour de produto, Resend (convites + leads da landing).
 
 ---
 
@@ -19,7 +21,7 @@ O produto cobre o dia a dia do colaborador (check-in, chat, diário, hábitos, p
 
 Visitante **não autenticado** em `/` vê a **landing de validação** (carta ao RH + formulário de interesse). Colaborador autenticado em `/` continua no dashboard emocional.
 
-**White-label hoje:** uma marca por deploy (`branding.ts` + assets Zēllu). Multi-marca por empresa (logo/cores/nome distintos por `company_id`) **não** está implementada — ver `todo/TODO-PRIORIDADES-PRODUCAO.md`.
+**White-label hoje:** uma marca por deploy (`branding.ts` + assets Zēllu). Multi-marca por empresa (logo/cores/nome distintos por `company_id`) **não** está implementada — ver `docs/historico/2026-08-PRIORIDADES-PRODUCAO.md`.
 
 **Stack resumida:** React 19 + TanStack Start (SSR) + Vite 7 + Tailwind 4 · Supabase (Auth + PostgreSQL + RLS) · OpenRouter (LLM) · Nitro (Vercel) · pdfmake (relatórios RH) · Resend (e-mail opcional) · Vitest + Playwright no CI.
 
@@ -36,7 +38,7 @@ zellu/
 ├── .vercelignore
 ├── vercel.json                   # framework: tanstack-start, cron: /api/jobs/retention
 ├── apresentacao/                 # deck HTML + roteiro + usuários de teste + linkedin.html
-├── documentacao/                 # BRD, PRD, FRD, SDD, API-DOCS, ROADMAP, USER-STORIES, TEST-PLAN, DEPLOY-PLAYBOOK
+├── docs/                         # BRD, PRD, FRD, SDD, API-DOCS, ROADMAP, USER-STORIES, TEST-PLAN, DEPLOY-PLAYBOOK
 ├── e2e/
 │   └── smoke.spec.ts             # Playwright: login, cookie httpOnly, headers, disclaimer
 ├── supabase/migrations/
@@ -100,7 +102,7 @@ zellu/
 ├── playwright.config.ts
 ├── PRODUCT.md                    # contexto de produto (Impeccable)
 ├── .impeccable/                  # config + briefs de superfície (landing)
-└── ANALISE_COMPLETA.md           # este arquivo
+└── docs/historico/2026-08-ANALISE-COMPLETA.md           # este arquivo
 ```
 
 `PadrãoDashi/` e `PLANS/` são histórico/referência — não descrevem o runtime atual.
@@ -471,13 +473,13 @@ Build local passa em `npm run build` (saída em `.vercel/output/`). Suite Vitest
 
 | Onde | O quê |
 |---|---|
-| `documentacao/` | BRD, PRD, FRD, SDD, API-DOCS, ROADMAP, USER-STORIES, TEST-PLAN, DEPLOY-PLAYBOOK — **v1.2** (2026-08-26) |
+| `docs/` | BRD, PRD, FRD, SDD, API-DOCS, ROADMAP, USER-STORIES, TEST-PLAN, DEPLOY-PLAYBOOK — **v1.2** (2026-08-26) |
 | `PRODUCT.md` | Contexto de produto para design (Impeccable) |
 | `README.md` | Início rápido, stack, env, deploy |
 | `.env.example` | Template de variáveis sem valores (incl. `LEADS_TO_EMAIL`) |
 | `apresentacao/` | Deck, roteiro, usuários de teste, `linkedin.html` |
-| `todo/TODO-PRIORIDADES-PRODUCAO.md` | Prioridades produção (white-label, bootstrap RH, etc.) |
-| `docs/SESSAO-DEBITO.md` | Histórico do débito de sessão (fechado) |
+| `docs/historico/2026-08-PRIORIDADES-PRODUCAO.md` | Prioridades produção (white-label, bootstrap RH, etc.) |
+| `docs/tecnico/SESSAO-HTTPONLY.md` | Histórico do débito de sessão (fechado) |
 | `charlie-metodo/` | Método de reprodução do companion (referência) |
 
 Scripts: `dev`, `build`, `build:dev`, `preview`, `lint`, `format`, `test`, `test:e2e`.

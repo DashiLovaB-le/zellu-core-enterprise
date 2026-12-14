@@ -214,7 +214,7 @@ JWT retornado (access_token + refresh_token)
     │
     ▼
 Sessão no cliente (Supabase JS); token enviado no body das server functions
-    │  (débito: cookie httpOnly ainda não é o padrão — docs/SESSAO-DEBITO.md)
+    │  (débito: cookie httpOnly ainda não é o padrão — docs/tecnico/SESSAO-HTTPONLY.md)
     ▼
 getUserRole lê `profiles.role` (não user_metadata)
     │

@@ -1,3 +1,5 @@
+> 🗄️ **Arquivado em 2026-12-14.** Documento congelado, mantido como registro. O status atual está em [`docs/ROADMAP.md`](../ROADMAP.md).
+
 # Roadmap do Produto — Zēllu
 
 > **Versão:** 1.2  
@@ -251,7 +253,7 @@ O desenvolvimento do Zēllu segue um modelo de fases Incrementais, construindo d
 | 16.3 Experiência "produto pronto" | ✅ |
 | 16.4 Testes de percepção (feedback humano) | ⏳ Pendente |
 | 16.5 Documentar posicionamento | ✅ |
-| 16.6 Apresentar proposta comercial | ⏳ Rascunho em `docs/PROPOSTA-COMERCIAL.md` |
+| 16.6 Apresentar proposta comercial | ⏳ Rascunho em `docs/comercial/PROPOSTA-COMERCIAL.md` |
 
 ---
 

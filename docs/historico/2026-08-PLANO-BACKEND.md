@@ -1,3 +1,5 @@
+> 🗄️ **Arquivado em 2026-12-14.** Documento congelado, mantido como registro. O status atual está em [`docs/ROADMAP.md`](../ROADMAP.md).
+
 # 🏗️ Plano de Construção do Backend — LVB-ZelluApp (Zēllu)
 
 > **Base:** TanStack Start (SSR) + Supabase + OpenRouter  
